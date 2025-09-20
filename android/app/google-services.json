@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1076401576021",
+    "project_id": "chattie-16fcc",
+    "storage_bucket": "chattie-16fcc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1076401576021:android:0d703ccb79b3bf4776dcdc",
+        "android_client_info": {
+          "package_name": "com.chattie.spirit"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0jmd7AjIbkdUaT4HlMXSb0MxICKcxtqU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
